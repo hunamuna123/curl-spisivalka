@@ -1,0 +1,20 @@
+services:
+  cdn:
+    build: .
+    image: hunadev-cdn
+    container_name: hunadev-cdn
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8090:8090"
+    environment:
+      - PUBLIC_BASE=https://hunadev.ru
+    volumes:
+      - ./data:/app/data
+    networks:
+      - default
+      - traefik
+
+networks:
+  traefik:
+    external: true
+    name: traefik-vine-web

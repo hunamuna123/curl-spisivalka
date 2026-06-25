@@ -1,0 +1,5 @@
+**/node_modules
+web/.nuxt
+web/.output/server
+data
+*.log

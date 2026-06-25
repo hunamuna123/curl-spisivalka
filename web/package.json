@@ -1,0 +1,13 @@
+{
+  "name": "hunadev-cdn-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "build": "nuxt build"
+  },
+  "devDependencies": {
+    "nuxt": "^4.0.0"
+  }
+}
